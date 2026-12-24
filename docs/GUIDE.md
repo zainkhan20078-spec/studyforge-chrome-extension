@@ -24,7 +24,7 @@ Local-first Chrome Manifest V3 extension for advanced study workflows: custom ed
 
 ## Prerequisites
 
-- Node.js 22.13+
+- Node.js 22.15+ (the test tools need it; the build runs on 22.13)
 - npm
 - Google Chrome
 

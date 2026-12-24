@@ -37,7 +37,7 @@
 
 ## Install
 
-You need Node.js 22.13 or newer and Google Chrome 120 or newer.
+You need Node.js 22.15 or newer and Google Chrome 120 or newer.
 
 ```bash
 git clone https://github.com/zainkhan20078-spec/studyforge-chrome-extension.git
