@@ -4,7 +4,7 @@ import {
   getNotebookSubjects,
   type JsonValue,
   type Notebook,
-} from "../db";
+} from "../storage/db";
 
 export type WorkspaceMode = "editor" | "search" | "analytics" | "help";
 

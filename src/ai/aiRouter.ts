@@ -1,4 +1,4 @@
-import { db, type AILog, type AIProvider } from "./db";
+import { db, type AILog, type AIProvider } from "../storage/db";
 import {
   acquireKey,
   ensureDefaultProviders,

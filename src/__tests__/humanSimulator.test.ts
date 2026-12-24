@@ -6,7 +6,7 @@ import {
   randomTypingDelay,
   shouldMakeTypingMistake,
   typoForChar,
-} from "../humanSimulator";
+} from "../typing/humanSimulator";
 
 describe("gaussianRandom", () => {
   it("stays at or above the 10ms floor", () => {

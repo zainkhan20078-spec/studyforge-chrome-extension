@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { ensureNotebookDocument, replaceDocumentBody } from "../googleDocsApi";
+import { ensureNotebookDocument, replaceDocumentBody } from "../google/googleDocsApi";
 
 function installChromeIdentityMock(): void {
   (globalThis as { chrome?: unknown }).chrome = {

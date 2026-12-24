@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { HOTKEY_REGISTRY } from "../hotkeyRegistry";
+import { HOTKEY_REGISTRY } from "../utils/hotkeyRegistry";
 
 export function HelpTab() {
   const [query, setQuery] = useState("");

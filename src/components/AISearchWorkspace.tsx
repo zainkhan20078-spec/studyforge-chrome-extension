@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { generateWithProvider } from "../aiRouter";
-import type { AIProvider } from "../db";
-import { ingestFiles } from "../fileIngestor";
-import { searchGoogleDrive, type GoogleDriveSearchResult } from "../googleDocsApi";
-import { captureAndReadScreen } from "../screenReader";
-import { readCurrentPage } from "../webAgent";
-import { getGoogleSearchEngineId, saveGoogleSearchConfig, type GoogleWebSearchResult } from "../googleSearch";
+import { generateWithProvider } from "../ai/aiRouter";
+import type { AIProvider } from "../storage/db";
+import { ingestFiles } from "../ingest/fileIngestor";
+import { searchGoogleDrive, type GoogleDriveSearchResult } from "../google/googleDocsApi";
+import { captureAndReadScreen } from "../agent/screenReader";
+import { readCurrentPage } from "../agent/webAgent";
+import { getGoogleSearchEngineId, saveGoogleSearchConfig, type GoogleWebSearchResult } from "../google/googleSearch";
 
 export interface AISearchSource {
   notebookName: string;

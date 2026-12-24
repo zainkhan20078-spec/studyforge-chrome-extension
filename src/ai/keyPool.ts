@@ -1,4 +1,4 @@
-import { db, type AIProvider, type ApiKey } from "./db";
+import { db, type AIProvider, type ApiKey } from "../storage/db";
 
 const STORAGE_MASTER_KEY = "aiKeyPoolMasterKeyV1";
 const DEFAULT_RATE_LIMIT = 60;

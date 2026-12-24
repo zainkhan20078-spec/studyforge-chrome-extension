@@ -5,8 +5,8 @@ import { NotebookView } from "./components/NotebookView";
 import { NotebookSidebar } from "./components/NotebookSidebar";
 import { WorkspaceHeader } from "./components/WorkspaceHeader";
 import { TabSettings } from "./components/TabSettings";
-import { exportAllData, importDataFile } from "./dataBackup";
-import { convertMathAstToPlainText } from "./astToDocs";
+import { exportAllData, importDataFile } from "./storage/dataBackup";
+import { convertMathAstToPlainText } from "./google/astToDocs";
 import {
   db,
   DEFAULT_NOTEBOOK_SUBJECTS,
@@ -15,16 +15,16 @@ import {
   type FeatureToggles,
   type Notebook,
   type NotebookSubject,
-} from "./db";
-import { findMatchingGlobalHotkey } from "./hotkeyRegistry";
-import { captureAndReadScreen } from "./screenReader";
-import { listProviders } from "./keyPool";
+} from "./storage/db";
+import { findMatchingGlobalHotkey } from "./utils/hotkeyRegistry";
+import { captureAndReadScreen } from "./agent/screenReader";
+import { listProviders } from "./ai/keyPool";
 import {
   enqueueNotebookChange,
   initializeSyncQueueWorker,
   subscribeToSyncStatus,
   type SyncSnapshot,
-} from "./syncQueue";
+} from "./notebook/syncQueue";
 import {
   EMPTY_MODULE_CONTENT,
   createNotebookPayload,
@@ -34,7 +34,7 @@ import {
   toSerializableContent,
   type NotebookModuleContent,
   type WorkspaceMode,
-} from "./lib/notebookOps";
+} from "./notebook/notebookOps";
 
 const INITIAL_SYNC_SNAPSHOT: SyncSnapshot = {
   state: "offline",

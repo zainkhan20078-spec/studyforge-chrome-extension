@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ingestFiles } from "../fileIngestor";
+import { ingestFiles } from "../ingest/fileIngestor";
 
 interface FileDropZoneProps {
   onTextIngested: (text: string) => void;

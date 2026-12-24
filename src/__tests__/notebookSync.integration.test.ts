@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
 import "fake-indexeddb/auto";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { db } from "../db";
-import { enqueueNotebookChange, flushSyncQueue } from "../syncQueue";
+import { db } from "../storage/db";
+import { enqueueNotebookChange, flushSyncQueue } from "../notebook/syncQueue";
 import { removeChromeMock } from "./helpers/chromeStorageMock";
 import { resetDb } from "./helpers/resetDb";
 

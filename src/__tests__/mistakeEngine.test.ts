@@ -1,7 +1,7 @@
 import "fake-indexeddb/auto";
 import { beforeEach, describe, expect, it } from "vitest";
-import { db } from "../db";
-import { applyMistakeProfile, ensureDefaultErrorProfile } from "../mistakeEngine";
+import { db } from "../storage/db";
+import { applyMistakeProfile, ensureDefaultErrorProfile } from "../typing/mistakeEngine";
 import { resetDb } from "./helpers/resetDb";
 
 beforeEach(async () => {

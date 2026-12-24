@@ -108,7 +108,7 @@ export async function searchGoogleDrive(query: string, maxResults = 8): Promise<
     } else if (!file.mimeType.startsWith("application/vnd.google-apps.")) {
       const fileResponse = await authedFetch(`${DRIVE_API_BASE}/files/${encodeURIComponent(file.id)}?alt=media`);
       const blob = await fileResponse.blob();
-      const ingested = await import("./fileIngestor").then(({ ingestFiles }) =>
+      const ingested = await import("../ingest/fileIngestor").then(({ ingestFiles }) =>
         ingestFiles([new File([blob], file.name, { type: file.mimeType })]),
       );
       text = ingested.combinedText;

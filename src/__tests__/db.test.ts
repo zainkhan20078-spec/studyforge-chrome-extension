@@ -1,7 +1,7 @@
 import "fake-indexeddb/auto";
 import Dexie from "dexie";
 import { beforeAll, describe, expect, it } from "vitest";
-import { db, DEFAULT_NOTEBOOK_SUBJECTS } from "../db";
+import { db, DEFAULT_NOTEBOOK_SUBJECTS } from "../storage/db";
 
 // Seeded before the singleton ever opens so the real v1 -> v3 upgrade path runs.
 beforeAll(async () => {

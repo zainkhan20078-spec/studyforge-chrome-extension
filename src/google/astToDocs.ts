@@ -1,5 +1,5 @@
-import type { JsonValue } from "./db";
-import type { EquationBlock, MathDocument, MathNode } from "./components/MathAST";
+import type { JsonValue } from "../storage/db";
+import type { EquationBlock, MathDocument, MathNode } from "../components/MathAST";
 
 export interface DocsTranslationResult {
   textToAppend: string;

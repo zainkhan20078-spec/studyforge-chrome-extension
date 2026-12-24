@@ -1,6 +1,6 @@
 import { useMemo, useRef } from "react";
-import { getNotebookSubjects, type FeatureToggles, type Notebook, type NotebookSubject } from "../db";
-import type { NotebookModuleContent } from "../lib/notebookOps";
+import { getNotebookSubjects, type FeatureToggles, type Notebook, type NotebookSubject } from "../storage/db";
+import type { NotebookModuleContent } from "../notebook/notebookOps";
 import { ContextualMiniPopup } from "./ContextualMiniPopup";
 import { AIChat } from "./AIChat";
 import { DyslexiaTrainer } from "./DyslexiaTrainer";

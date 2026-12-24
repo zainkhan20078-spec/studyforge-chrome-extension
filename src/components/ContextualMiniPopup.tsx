@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import type { FeatureToggles } from "../db";
-import { getHotkeysForFeatureSet } from "../hotkeyRegistry";
+import type { FeatureToggles } from "../storage/db";
+import { getHotkeysForFeatureSet } from "../utils/hotkeyRegistry";
 import { ManualToolbar, type ManualAction } from "./ManualToolbar";
 
 interface ContextualMiniPopupProps {

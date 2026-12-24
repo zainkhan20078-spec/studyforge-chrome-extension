@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { zipSync } from "fflate";
 import { describe, expect, it } from "vitest";
-import { ingestFiles } from "../fileIngestor";
+import { ingestFiles } from "../ingest/fileIngestor";
 
 function createMinimalPdf(): ArrayBuffer {
   const stream = "BT /F1 12 Tf 20 100 Td (PDF parser works) Tj ET";

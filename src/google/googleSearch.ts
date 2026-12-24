@@ -1,4 +1,4 @@
-import { decryptLocalSecret, encryptLocalSecret } from "./keyPool";
+import { decryptLocalSecret, encryptLocalSecret } from "../ai/keyPool";
 
 const STORAGE_KEY = "googleProgrammableSearchConfigV1";
 const API_ENDPOINT = "https://www.googleapis.com/customsearch/v1";

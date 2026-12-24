@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { getNotebookSubjects, type Notebook, type NotebookSubject } from "../db";
-import { firstEnabledModule } from "../lib/notebookOps";
+import { getNotebookSubjects, type Notebook, type NotebookSubject } from "../storage/db";
+import { firstEnabledModule } from "../notebook/notebookOps";
 
 interface NotebookSidebarProps {
   notebooks: Notebook[];

@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
-import { generateWithProvider, routeAIRequest } from "../aiRouter";
-import { executeBlueprintWrite, readDocumentStructure } from "../deepDocsExecutor";
-import { runWebAgent, type AgentAction, type AgentMode } from "../webAgent";
-import type { AIProvider } from "../db";
-import { parseNaturalCommand } from "../naturalCommandParser";
+import { generateWithProvider, routeAIRequest } from "../ai/aiRouter";
+import { executeBlueprintWrite, readDocumentStructure } from "../google/deepDocsExecutor";
+import { runWebAgent, type AgentAction, type AgentMode } from "../agent/webAgent";
+import type { AIProvider } from "../storage/db";
+import { parseNaturalCommand } from "../ai/naturalCommandParser";
 import {
   deleteApiKey,
   addCustomProvider,
@@ -11,7 +11,7 @@ import {
   listProviders,
   saveApiKey,
   type ProviderRegistry,
-} from "../keyPool";
+} from "../ai/keyPool";
 
 interface AIChatProps {
   notebookContext: string;

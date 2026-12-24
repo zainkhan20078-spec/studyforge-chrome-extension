@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseNaturalCommand } from "../naturalCommandParser";
+import { parseNaturalCommand } from "../ai/naturalCommandParser";
 
 describe("parseNaturalCommand", () => {
   it("parses the create-new-doc example from the README", () => {

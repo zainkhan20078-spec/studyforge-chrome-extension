@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { joinTokens, shouldProtectToken, tokenizeWithProtectedSpans } from "../protectedSpans";
+import { joinTokens, shouldProtectToken, tokenizeWithProtectedSpans } from "../typing/protectedSpans";
 
 describe("shouldProtectToken", () => {
   it("protects URLs", () => {

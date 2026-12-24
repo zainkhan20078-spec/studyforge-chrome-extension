@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { detectCaptchaFindings, solveCaptchaWithFallback, type CaptchaFinding } from "../captchaSolver";
+import { detectCaptchaFindings, solveCaptchaWithFallback, type CaptchaFinding } from "../agent/captchaSolver";
 
 afterEach(() => {
   document.body.innerHTML = "";

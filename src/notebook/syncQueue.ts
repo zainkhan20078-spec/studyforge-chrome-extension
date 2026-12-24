@@ -1,4 +1,4 @@
-import { db, type JsonValue, type SyncQueueItem } from "./db";
+import { db, type JsonValue, type SyncQueueItem } from "../storage/db";
 
 export type SyncIndicatorState = "synced" | "syncing" | "offline" | "error";
 

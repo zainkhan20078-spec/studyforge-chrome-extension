@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { createNotebookSnapshotWriter } from "../notebookSnapshot";
+import { createNotebookSnapshotWriter } from "../notebook/notebookSnapshot";
 
 describe("createNotebookSnapshotWriter", () => {
   it("replaces prior notebook contents for each edit and clears deleted content", async () => {

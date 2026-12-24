@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { convertMathAstToPlainText, translateNotebookPayloadToDocText } from "../astToDocs";
+import { convertMathAstToPlainText, translateNotebookPayloadToDocText } from "../google/astToDocs";
 import {
   createAtomNode,
   createEquationBlock,

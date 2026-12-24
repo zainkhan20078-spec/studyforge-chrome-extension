@@ -1,4 +1,4 @@
-import { routeAIRequest } from "./aiRouter";
+import { routeAIRequest } from "../ai/aiRouter";
 import {
   findBestElementByHint,
   isDestructiveActionLabel,

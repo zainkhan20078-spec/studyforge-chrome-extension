@@ -1,4 +1,4 @@
-import type { FeatureToggles } from "./db";
+import type { FeatureToggles } from "../storage/db";
 
 export type HotkeyScope = "global" | "math" | "physics" | "lengua" | "ai";
 export type HotkeyFeature = "core" | "math" | "physics" | "lengua" | "ai";

@@ -1,8 +1,8 @@
 import { useState, type ChangeEvent, type RefObject } from "react";
-import type { AIProvider } from "../db";
-import { saveApiKey } from "../keyPool";
-import type { SyncSnapshot } from "../syncQueue";
-import type { WorkspaceMode } from "../lib/notebookOps";
+import type { AIProvider } from "../storage/db";
+import { saveApiKey } from "../ai/keyPool";
+import type { SyncSnapshot } from "../notebook/syncQueue";
+import type { WorkspaceMode } from "../notebook/notebookOps";
 import { SyncStatusIndicator } from "./SyncStatusIndicator";
 
 interface WorkspaceHeaderProps {

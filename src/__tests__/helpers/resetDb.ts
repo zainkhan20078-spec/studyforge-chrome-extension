@@ -1,5 +1,5 @@
 import "fake-indexeddb/auto";
-import { db } from "../../db";
+import { db } from "../../storage/db";
 
 // Clearing tables (instead of db.delete()) keeps the Dexie singleton usable
 // across tests; IndexedDB's clear() also resets auto-increment key generators.

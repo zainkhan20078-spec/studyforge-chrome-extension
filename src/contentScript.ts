@@ -1,13 +1,13 @@
-import { addWatchModeHighlight, detectCaptchaFindings, solveCaptchaWithFallback } from "./captchaSolver";
-import { classifyRole, findBestElementByHint, type AgentPageSnapshot, type InteractiveElement } from "./domExtractor";
+import { addWatchModeHighlight, detectCaptchaFindings, solveCaptchaWithFallback } from "./agent/captchaSolver";
+import { classifyRole, findBestElementByHint, type AgentPageSnapshot, type InteractiveElement } from "./agent/domExtractor";
 import {
   generateMousePath,
   randomScrollStep,
   randomTypingDelay,
   shouldMakeTypingMistake,
   typoForChar,
-} from "./humanSimulator";
-import type { AgentAction } from "./webAgent";
+} from "./typing/humanSimulator";
+import type { AgentAction } from "./agent/webAgent";
 
 interface FullPageCaptureChunk {
   index: number;

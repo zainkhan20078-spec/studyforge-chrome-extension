@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { splitIntoHumanChunks, TypewriterEngine } from "../typewriterEngine";
+import { splitIntoHumanChunks, TypewriterEngine } from "../typing/typewriterEngine";
 
 describe("splitIntoHumanChunks", () => {
   it("returns no chunks for empty input", () => {

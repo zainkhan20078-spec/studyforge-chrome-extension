@@ -1,7 +1,7 @@
 import "fake-indexeddb/auto";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { db, DEFAULT_FEATURE_TOGGLES } from "../db";
-import { importDataFile } from "../dataBackup";
+import { db, DEFAULT_FEATURE_TOGGLES } from "../storage/db";
+import { importDataFile } from "../storage/dataBackup";
 import { resetDb } from "./helpers/resetDb";
 
 const emptyBackup = {

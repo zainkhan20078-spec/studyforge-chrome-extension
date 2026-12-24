@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
-import type { ErrorProfile, Notebook } from "../db";
-import { ensureDefaultErrorProfile, getErrorProfiles } from "../mistakeEngine";
+import type { ErrorProfile, Notebook } from "../storage/db";
+import { ensureDefaultErrorProfile, getErrorProfiles } from "../typing/mistakeEngine";
 import {
   injectProfileIntoNotebook,
   restoreNotebookFromLatestBackup,
   type NotebookTextSnapshot,
-} from "../notebookInjector";
+} from "../notebook/notebookInjector";
 
 interface DyslexiaTrainerProps {
   notebook: Notebook;

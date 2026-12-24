@@ -1,4 +1,4 @@
-import { searchGoogleWeb } from "./googleSearch";
+import { searchGoogleWeb } from "./google/googleSearch";
 import {
   appendTextChunk,
   applyHighlight,
@@ -10,10 +10,10 @@ import {
   getDocumentStructure,
   getDocumentText,
   insertTextAt,
-} from "./googleDocsApi";
-import { splitIntoHumanChunks, TypewriterEngine } from "./typewriterEngine";
-import type { DocumentBlueprint, HighlightDirective } from "./documentBlueprint";
-import { resolveNotebookDocId, syncNotebookSnapshot } from "./notebookSync";
+} from "./google/googleDocsApi";
+import { splitIntoHumanChunks, TypewriterEngine } from "./typing/typewriterEngine";
+import type { DocumentBlueprint, HighlightDirective } from "./google/documentBlueprint";
+import { resolveNotebookDocId, syncNotebookSnapshot } from "./notebook/notebookSync";
 
 interface SyncNotebookMessage {
   type: "SYNC_NOTEBOOK_CHANGE";

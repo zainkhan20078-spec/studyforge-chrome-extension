@@ -1,4 +1,4 @@
-import { db, type ErrorPattern, type ErrorProfile } from "./db";
+import { db, type ErrorPattern, type ErrorProfile } from "../storage/db";
 import { joinTokens, tokenizeWithProtectedSpans } from "./protectedSpans";
 
 export interface MistakeEngineRunOptions {

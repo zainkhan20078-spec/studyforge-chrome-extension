@@ -1,8 +1,8 @@
 import "fake-indexeddb/auto";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { db } from "../db";
-import { generateWithProvider } from "../aiRouter";
-import { saveApiKey } from "../keyPool";
+import { db } from "../storage/db";
+import { generateWithProvider } from "../ai/aiRouter";
+import { saveApiKey } from "../ai/keyPool";
 import { installChromeStorageMock, removeChromeMock } from "./helpers/chromeStorageMock";
 import { resetDb } from "./helpers/resetDb";
 

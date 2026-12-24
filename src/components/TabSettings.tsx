@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { FeatureToggles, Notebook } from "../db";
+import type { FeatureToggles, Notebook } from "../storage/db";
 
 interface TabSettingsProps {
   notebook: Notebook | null;

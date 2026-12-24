@@ -17,7 +17,7 @@ import {
   type MathNode,
   type MathSlot,
 } from "./MathAST";
-import { renderMathNodeAsText } from "../astToDocs";
+import { renderMathNodeAsText } from "../google/astToDocs";
 import { applyTextMacroOnSpace, resolveMathMacro } from "./MacroEngine";
 import { ManualToolbar, type ManualAction } from "./ManualToolbar";
 import {

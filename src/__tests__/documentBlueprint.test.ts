@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildHighlightDirectives, normalizeDocName } from "../documentBlueprint";
+import { buildHighlightDirectives, normalizeDocName } from "../google/documentBlueprint";
 
 describe("normalizeDocName", () => {
   it("trims whitespace and surrounding quotes", () => {

@@ -1,6 +1,6 @@
-import { translateNotebookPayloadToDocText } from "./astToDocs";
-import { db, type Notebook } from "./db";
-import { applyMistakeProfile } from "./mistakeEngine";
+import { translateNotebookPayloadToDocText } from "../google/astToDocs";
+import { db, type Notebook } from "../storage/db";
+import { applyMistakeProfile } from "../typing/mistakeEngine";
 
 export interface NotebookTextSnapshot {
   math: string;

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { applyStylePass, enforceHumanStyle } from "../stylePass";
+import { applyStylePass, enforceHumanStyle } from "../ai/stylePass";
 
 describe("enforceHumanStyle", () => {
   it("strips AI self-references", () => {

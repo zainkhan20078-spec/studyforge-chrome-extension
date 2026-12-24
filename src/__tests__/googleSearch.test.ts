@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { getGoogleSearchEngineId, saveGoogleSearchConfig, searchGoogleWeb } from "../googleSearch";
+import { getGoogleSearchEngineId, saveGoogleSearchConfig, searchGoogleWeb } from "../google/googleSearch";
 import { installChromeStorageMock, removeChromeMock } from "./helpers/chromeStorageMock";
 
 beforeEach(() => {

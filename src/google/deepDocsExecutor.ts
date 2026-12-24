@@ -1,4 +1,4 @@
-import { applyMistakeProfile, ensureDefaultErrorProfile } from "./mistakeEngine";
+import { applyMistakeProfile, ensureDefaultErrorProfile } from "../typing/mistakeEngine";
 import { buildHighlightDirectives, type DocumentBlueprint } from "./documentBlueprint";
 
 export interface DocsExecutionResult {

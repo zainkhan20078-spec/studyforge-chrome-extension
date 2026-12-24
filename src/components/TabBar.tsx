@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Notebook } from "../db";
+import type { Notebook } from "../storage/db";
 
 interface TabBarProps {
   notebooks: Notebook[];

@@ -1,4 +1,4 @@
-import type { SyncSnapshot } from "../syncQueue";
+import type { SyncSnapshot } from "../notebook/syncQueue";
 
 interface SyncStatusIndicatorProps {
   snapshot: SyncSnapshot;
