@@ -98,7 +98,7 @@ textarea {
   width: 36px;
   height: 36px;
   place-items: center;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #0b57d0;
   color: #fff;
   font-size: 18px;
@@ -114,15 +114,13 @@ textarea {
 .brand-copy span,
 .eyebrow {
   color: #64748b;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 500;
 }
 
 .brand-copy strong {
   color: #1f2937;
-  font-size: 14px;
+  font-size: 16px;
   letter-spacing: -0.01em;
 }
 
@@ -1336,16 +1334,14 @@ textarea {
 .math-template-topic h4 {
   margin: 2px 0 0;
   color: #526176;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
 }
 
 .math-template-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
-  gap: 7px;
+  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+  gap: 8px;
 }
 
 .math-template-button {

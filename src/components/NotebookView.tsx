@@ -173,8 +173,7 @@ export function NotebookView({
       <header className="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 sm:p-5">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <p className="text-xs font-medium uppercase tracking-wide text-indigo-300">Your study space</p>
-            <h2 className="mt-1 text-2xl font-semibold tracking-tight text-white">{notebook.name}</h2>
+            <h2 className="text-2xl font-semibold tracking-tight text-white">{notebook.name}</h2>
           </div>
           <div className="flex items-center gap-2">
             <button

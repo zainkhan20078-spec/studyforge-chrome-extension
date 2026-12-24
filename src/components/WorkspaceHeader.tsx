@@ -68,8 +68,8 @@ export function WorkspaceHeader({
           S
         </div>
         <div className="brand-copy">
-          <span>2 Bachillerato</span>
-          <strong>Study space</strong>
+          <strong>StudyForge</strong>
+          <span>2º Bachillerato</span>
         </div>
       </div>
       <nav className="hub-navigation" aria-label="Workspace views">

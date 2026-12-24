@@ -247,7 +247,7 @@ export function AISearchWorkspace({ initialQuery, sources, providers, selectedPr
   return (
     <section className="ai-search-workspace">
       <header className="ai-search-intro">
-        <span className="eyebrow">AI SEARCH & STUDY</span>
+        <span className="eyebrow">AI search and study</span>
         <h2>Ask, solve, and search your study material</h2>
         <p>Ask a question to get an explanation, or add sources below when you want AI to use them.</p>
       </header>

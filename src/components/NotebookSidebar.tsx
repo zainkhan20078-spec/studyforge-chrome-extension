@@ -64,7 +64,7 @@ export function NotebookSidebar({
     <aside className={`workspace-sidebar ${isCollapsed ? "sidebar-collapsed" : ""}`} aria-label="Notebook navigation">
       <div className="sidebar-heading">
         <div>
-          <span className="eyebrow">LIBRARY</span>
+          <span className="eyebrow">Library</span>
           <h2>Your notebooks</h2>
         </div>
         <button

@@ -744,7 +744,7 @@ export default function App() {
         <section className="workspace-main" aria-label="Main workspace">
           <div className="canvas-toolbar">
             <div>
-              <p className="eyebrow">{activeView.toUpperCase()}</p>
+              <p className="eyebrow">{activeView.charAt(0).toUpperCase() + activeView.slice(1)}</p>
               <h1>
                 {activeView === "search"
                   ? "Search"

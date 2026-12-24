@@ -12,7 +12,11 @@ const STYLE_BY_STATE: Record<SyncSnapshot["state"], { dot: string; label: string
 };
 
 export function SyncStatusIndicator({ snapshot }: SyncStatusIndicatorProps) {
-  const stateStyle = STYLE_BY_STATE[snapshot.state];
+  // Before the first successful sync, an error means Google Docs is not set up yet.
+  const notConnected = snapshot.state === "error" && snapshot.lastSyncedAt === null;
+  const stateStyle = notConnected
+    ? { dot: "bg-slate-400", label: "Saved on this device" }
+    : STYLE_BY_STATE[snapshot.state];
 
   return (
     <div
@@ -20,7 +24,9 @@ export function SyncStatusIndicator({ snapshot }: SyncStatusIndicatorProps) {
       role="status"
       aria-live="polite"
       title={
-        snapshot.state === "error"
+        notConnected
+          ? `Google Docs is not connected yet. ${snapshot.lastError ?? ""}`.trim()
+          : snapshot.state === "error"
           ? snapshot.lastError ?? "Google Docs sync failed. Check your connection and retry."
           : snapshot.state === "offline"
             ? "Notes are saved locally and will sync when you're back online."
@@ -29,7 +35,7 @@ export function SyncStatusIndicator({ snapshot }: SyncStatusIndicatorProps) {
     >
       <span className={`h-2 w-2 shrink-0 rounded-full ${stateStyle.dot}`} aria-hidden="true" />
       <span>{stateStyle.label}</span>
-      {snapshot.queuedCount > 0 && (
+      {snapshot.queuedCount > 0 && !notConnected && (
         <span className="border-l border-slate-700 pl-2 text-slate-400">
           {snapshot.queuedCount} {snapshot.state === "error" ? "pending" : "queued"}
         </span>
