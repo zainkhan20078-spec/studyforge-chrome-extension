@@ -3,13 +3,15 @@
 **A local-first Chrome extension for studying 2º de Bachillerato.** StudyForge combines subject notebooks, a visual equation editor, AI-assisted search and Google Docs sync in the browser's side panel. Notes are stored on your device.
 
 [![CI](https://github.com/zainkhan20078-spec/studyforge-chrome-extension/actions/workflows/ci.yml/badge.svg)](https://github.com/zainkhan20078-spec/studyforge-chrome-extension/actions/workflows/ci.yml)
-![Manifest V3](https://img.shields.io/badge/Chrome-Manifest_V3-4285f4)
-![React 19](https://img.shields.io/badge/React-19-149eca)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6)
 
-![StudyForge demo: inserting equations, previewing them and switching subjects](docs/media/demo.gif)
+Built with React 19, TypeScript and Chrome Manifest V3.
 
-> Recorded from the built extension without a Google account connected, which is why the header shows that Docs sync failed. Notes still save locally.
+<p align="center">
+  <a href="docs/media/demo.mp4"><img src="docs/media/demo.gif" width="900" alt="Captioned walkthrough of StudyForge: inserting equations from templates, previewing them typeset, switching to physics and opening AI search"></a>
+</p>
+<p align="center"><sub>23-second walkthrough. <a href="docs/media/demo.mp4">Watch it in full quality (MP4)</a>.</sub></p>
+
+> Recorded from the built extension with no Google account connected, so notes are saved on the device only.
 
 ## Features
 
