@@ -86,4 +86,5 @@ StudyForge is a personal project and is not on the Chrome Web Store. The remaini
 
 ## License
 
-[Personal, non-commercial use only](LICENSE).
+- **Individuals:** free to use, change and share for personal, non-commercial purposes under the [Personal, Non-Commercial Use License](LICENSE).
+- **Businesses:** ask for permission or buy a commercial license before using it. See [business use](COMMERCIAL-LICENSE.md).
